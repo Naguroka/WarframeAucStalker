@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+# Credentials
+token.ini
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+Thumbs.db
+.DS_Store
